@@ -1,0 +1,24 @@
+{
+  "name": "int2t05-science",
+  "owner": {
+    "name": "int2t05",
+    "url": "https://github.com/int2t05"
+  },
+  "description": "General-purpose scientific research skills pack with shared research principles injected at session start and human-auditable academic workflows.",
+  "plugins": [
+    {
+      "name": "science-skills",
+      "source": "./",
+      "description": "Task-focused general-purpose scientific research skills across the research lifecycle (ideate -> literature -> design -> execute -> write -> verify -> publish).",
+      "category": "science",
+      "keywords": [
+        "science",
+        "research",
+        "academic",
+        "agent-skills",
+        "reproducibility",
+        "peer-review"
+      ]
+    }
+  ]
+}

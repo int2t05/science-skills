@@ -1,0 +1,36 @@
+{
+  "name": "science-skills",
+  "version": "1.0.0",
+  "description": "Task-focused general-purpose scientific research workflows for Claude Code, Codex and other coding agents.",
+  "author": {
+    "name": "int2t",
+    "url": "https://github.com/int2t05"
+  },
+  "repository": "https://github.com/int2t05/science-skills",
+  "license": "MIT",
+  "keywords": [
+    "science",
+    "research",
+    "agent-skills",
+    "codex",
+    "academic"
+  ],
+  "skills": [
+    "./skills/01-ideate",
+    "./skills/02-literature",
+    "./skills/03-design",
+    "./skills/04-execute",
+    "./skills/05-write",
+    "./skills/06-verify",
+    "./skills/07-publish",
+    "./skills/meta"
+  ],
+  "hooks": { "hooks": {} },
+  "interface": {
+    "displayName": "Science Skills",
+    "shortDescription": "Task-focused scientific research workflows",
+    "developerName": "int2t",
+    "category": "Research",
+    "brandColor": "#2563eb"
+  }
+}

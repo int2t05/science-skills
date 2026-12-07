@@ -1,0 +1,43 @@
+{
+  "name": "science-skills",
+  "version": "1.0.0",
+  "description": "Cross-platform general-purpose scientific research skills across the research lifecycle, with shared evidence principles, human-auditable documents and self-contained portable installation.",
+  "author": {
+    "name": "int2t"
+  },
+  "license": "MIT",
+  "keywords": [
+    "science",
+    "research",
+    "academic",
+    "agent-skills",
+    "reproducibility",
+    "scientific-writing",
+    "peer-review"
+  ],
+  "skills": [
+    "./skills/meta/using-skills",
+    "./skills/meta/skill-authoring",
+    "./skills/01-ideate/research-brainstorm",
+    "./skills/01-ideate/hypothesis-framing",
+    "./skills/01-ideate/grant-proposal",
+    "./skills/02-literature/literature-search",
+    "./skills/02-literature/paper-reading",
+    "./skills/02-literature/literature-synthesis",
+    "./skills/03-design/experiment-design",
+    "./skills/03-design/methodology-audit",
+    "./skills/04-execute/data-analysis",
+    "./skills/04-execute/experiment-logging",
+    "./skills/04-execute/scientific-plotting",
+    "./skills/05-write/paper-outline",
+    "./skills/05-write/manuscript-drafting",
+    "./skills/05-write/academic-polishing",
+    "./skills/05-write/latex-workflow",
+    "./skills/06-verify/citation-audit",
+    "./skills/06-verify/reproducibility-check",
+    "./skills/06-verify/peer-review",
+    "./skills/07-publish/rebuttal-writing",
+    "./skills/07-publish/academic-presentation",
+    "./skills/07-publish/research-handoff"
+  ]
+}

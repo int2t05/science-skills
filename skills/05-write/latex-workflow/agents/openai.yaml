@@ -1,0 +1,3 @@
+interface:
+  display_name: "LaTeX Workflow"
+  short_description: "Build, diagnose, and format reproducible LaTeX academic…"

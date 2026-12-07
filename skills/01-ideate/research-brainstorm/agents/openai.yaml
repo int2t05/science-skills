@@ -1,0 +1,5 @@
+interface:
+  display_name: "Research Brainstorm"
+  short_description: "Explore and stress-test early research directions before…"
+policy:
+  allow_implicit_invocation: false

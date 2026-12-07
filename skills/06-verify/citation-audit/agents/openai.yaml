@@ -1,0 +1,3 @@
+interface:
+  display_name: "Citation Audit"
+  short_description: "Verify bibliography metadata and attributed claims against…"

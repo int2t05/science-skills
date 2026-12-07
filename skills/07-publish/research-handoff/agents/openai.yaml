@@ -1,0 +1,5 @@
+interface:
+  display_name: "Research Handoff"
+  short_description: "Package current study state, artifacts, and open risks for…"
+policy:
+  allow_implicit_invocation: false

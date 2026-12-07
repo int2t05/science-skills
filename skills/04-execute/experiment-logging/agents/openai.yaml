@@ -1,0 +1,3 @@
+interface:
+  display_name: "Experiment Logging"
+  short_description: "Record reproducible experiment runs, parameters, and failure…"

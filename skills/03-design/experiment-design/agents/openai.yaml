@@ -1,0 +1,3 @@
+interface:
+  display_name: "Experiment Design"
+  short_description: "Design controlled experiments, ablations, and statistical test…"

@@ -1,0 +1,44 @@
+name: validate
+
+on:
+  pull_request:
+    paths:
+      - 'skills/**'
+      - '.codex-plugin/**'
+      - '.claude-plugin/**'
+      - 'references/**'
+      - 'scripts/**'
+      - 'AGENTS.md'
+      - '.agents/**'
+      - 'docs/**'
+      - 'README*'
+      - 'test/**'
+      - 'hooks/**'
+      - '.github/workflows/validate.yml'
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.x'
+      - name: Regenerate Codex adapters
+        run: python scripts/gen-agents-yaml.py
+      - name: Check adapters are in sync
+        run: |
+          if [ -n "$(git status --porcelain -- ':(glob)skills/*/*/agents/openai.yaml')" ]; then
+            echo "::error::agents/openai.yaml files are out of sync. Run 'python scripts/gen-agents-yaml.py' locally and commit."
+            git diff --stat -- ':(glob)skills/*/*/agents/openai.yaml'
+            exit 1
+          fi
+      - name: Validate skills
+        run: python scripts/validate-skills.py
+      - name: Exercise self-contained installation
+        run: python -m unittest discover -s test -v

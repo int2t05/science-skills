@@ -1,0 +1,3 @@
+interface:
+  display_name: "Methodology Audit"
+  short_description: "Audit study designs for confounders, data leakage, and…"
